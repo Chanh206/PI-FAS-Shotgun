@@ -1,0 +1,17 @@
+[2026-07-18 16:17:50 +0700] Command: Scripts/03b_validate_amr_read_support.sh /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03b_AMR_read_support /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03b_AMR_read_support/step3b.log
+[2026-07-18 16:17:50 +0700] Host: admin01-123456789; threads=16
+[2026-07-18 16:17:50 +0700] START JC1A read-back mapping: bash -o pipefail -c minimap2 -ax sr -t "$5" "$1" "$2" "$3" | samtools view -@ "$5" -b -F 2308 - | samtools sort -@ "$5" -o "$4" - _ /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/assemblies/JC1A/final.contigs.fa /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R2.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03b_AMR_read_support/tables/JC1A.assembly_mapped.bam 16
+[M::mm_idx_gen::0.006*1.33] collected minimizers
+[M::mm_idx_gen::0.008*3.71] sorted minimizers
+[M::main::0.008*3.70] loaded/built the index for 85 target sequence(s)
+[M::mm_mapopt_update::0.008*3.70] mid_occ = 1000
+[M::mm_idx_stat] kmer size: 21; skip: 11; is_hpc: 0; #seq: 85
+[M::mm_idx_stat::0.009*3.43] distinct minimizers: 10557 (97.24% are singletons); average occurrences: 1.038; average spacing: 6.209; total length: 68019
+[M::worker_pipeline::0.769*2.64] mapped 202338 sequences
+[M::main] Version: 2.31-r1302
+[M::main] CMD: minimap2 -ax sr -t 16 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/assemblies/JC1A/final.contigs.fa /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R2.clean.fastq.gz
+[M::main] Real time: 0.773 sec; CPU: 2.035 sec; Peak RSS: 0.104 GB
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[2026-07-18 16:17:51 +0700] END JC1A read-back mapping
+[2026-07-18 16:17:51 +0700] JP4D: no AMR rows; skipping read-back mapping
+[2026-07-18 16:17:51 +0700] AMR read-support validation complete

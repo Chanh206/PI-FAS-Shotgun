@@ -1,0 +1,6 @@
+Running: amrfinder --database /tmp/amrfinderplus/latest --database_version
+Software directory: '/mnt/Suran_database/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/.conda_env/bin/'
+Software version: 4.2.7
+Database directory: '/tmp/amrfinderplus/2026-05-15.1'
+Database version: 2026-05-15.1
+amrfinder took 0 seconds to complete

@@ -1,0 +1,23 @@
+	Command being timed: "megahit -1 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R1.clean.fastq.gz -2 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R2.clean.fastq.gz -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/assemblies/JP4D --min-contig-len 500 --memory 0.8 --num-cpu-threads 16"
+	User time (seconds): 7399.41
+	System time (seconds): 41.69
+	Percent of CPU this job got: 1401%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:50.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 914444
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 827
+	Minor (reclaiming a frame) page faults: 7967423
+	Voluntary context switches: 923834
+	Involuntary context switches: 15506
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 7979960
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,73 @@
+[2026-07-18 13:15:16 +0700] Command: Scripts/03_amr_gene_detection.sh /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/step3.log
+[2026-07-18 13:15:16 +0700] Host: admin01-123456789; threads=16
+[2026-07-18 13:15:16 +0700] Reusing existing assembly: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/assemblies/JC1A/final.contigs.fa
+[2026-07-18 13:15:16 +0700] START JC1A AMRFinderPlus: amrfinder -n /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/assemblies/JC1A/final.contigs.fa --plus --threads 16 --database /tmp/amrfinderplus/latest -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/tables/JC1A.amrfinder.tsv
+Running: amrfinder -n /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/assemblies/JC1A/final.contigs.fa --plus --threads 16 --database /tmp/amrfinderplus/latest -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/tables/JC1A.amrfinder.tsv
+Software directory: /mnt/Suran_database/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/.conda_env/bin/
+Software version: 4.2.7
+Database directory: /tmp/amrfinderplus/2026-05-15.1
+Database version: 2026-05-15.1
+AMRFinder translated nucleotide search
+  - include -O ORGANISM, --organism ORGANISM option to add mutation searches and suppress common proteins
+Running blastx
+Making report
+amrfinder took 0 seconds to complete
+[2026-07-18 13:15:16 +0700] END JC1A AMRFinderPlus
+[2026-07-18 13:15:16 +0700] START JP4D MEGAHIT: megahit -1 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R1.clean.fastq.gz -2 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R2.clean.fastq.gz -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/assemblies/JP4D --min-contig-len 500 --memory 0.8 --num-cpu-threads 16
+2026-07-18 13:15:16 - MEGAHIT v1.2.9
+2026-07-18 13:15:16 - Using megahit_core with POPCNT and BMI2 support
+2026-07-18 13:15:16 - Convert reads to binary library
+2026-07-18 13:15:20 - b'INFO  sequence/io/sequence_lib.cpp  :   75 - Lib 0 (/mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R1.clean.fastq.gz,/mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R2.clean.fastq.gz): pe, 1853824 reads, 251 max length'
+2026-07-18 13:15:20 - b'INFO  utils/utils.h                 :  152 - Real: 3.1051\tuser: 1.9134\tsys: 0.5145\tmaxrss: 161100'
+2026-07-18 13:15:20 - k-max reset to: 141 
+2026-07-18 13:15:20 - Start assembly. Number of CPU threads 16 
+2026-07-18 13:15:20 - k list: 21,29,39,59,79,99,119,141 
+2026-07-18 13:15:20 - Memory used: 864608295321
+2026-07-18 13:15:20 - Extract solid (k+1)-mers for k = 21 
+2026-07-18 13:15:27 - Build graph for k = 21 
+2026-07-18 13:15:39 - Assemble contigs from SdBG for k = 21
+2026-07-18 13:16:27 - Local assembly for k = 21
+2026-07-18 13:16:38 - Extract iterative edges from k = 21 to 29 
+2026-07-18 13:16:45 - Build graph for k = 29 
+2026-07-18 13:16:56 - Assemble contigs from SdBG for k = 29
+2026-07-18 13:17:23 - Local assembly for k = 29
+2026-07-18 13:17:41 - Extract iterative edges from k = 29 to 39 
+2026-07-18 13:17:43 - Build graph for k = 39 
+2026-07-18 13:17:50 - Assemble contigs from SdBG for k = 39
+2026-07-18 13:18:12 - Local assembly for k = 39
+2026-07-18 13:18:45 - Extract iterative edges from k = 39 to 59 
+2026-07-18 13:18:48 - Build graph for k = 59 
+2026-07-18 13:18:53 - Assemble contigs from SdBG for k = 59
+2026-07-18 13:19:15 - Local assembly for k = 59
+2026-07-18 13:20:07 - Extract iterative edges from k = 59 to 79 
+2026-07-18 13:20:09 - Build graph for k = 79 
+2026-07-18 13:20:14 - Assemble contigs from SdBG for k = 79
+2026-07-18 13:20:40 - Local assembly for k = 79
+2026-07-18 13:21:31 - Extract iterative edges from k = 79 to 99 
+2026-07-18 13:21:33 - Build graph for k = 99 
+2026-07-18 13:21:40 - Assemble contigs from SdBG for k = 99
+2026-07-18 13:22:01 - Local assembly for k = 99
+2026-07-18 13:22:46 - Extract iterative edges from k = 99 to 119 
+2026-07-18 13:22:48 - Build graph for k = 119 
+2026-07-18 13:22:53 - Assemble contigs from SdBG for k = 119
+2026-07-18 13:23:10 - Local assembly for k = 119
+2026-07-18 13:23:47 - Extract iterative edges from k = 119 to 141 
+2026-07-18 13:23:49 - Build graph for k = 141 
+2026-07-18 13:23:53 - Assemble contigs from SdBG for k = 141
+2026-07-18 13:24:07 - Merging to output final contigs 
+2026-07-18 13:24:07 - 42348 contigs, total 40700351 bp, min 500 bp, max 58215 bp, avg 961 bp, N50 958 bp
+2026-07-18 13:24:07 - ALL DONE. Time elapsed: 530.836415 seconds 
+[2026-07-18 13:24:07 +0700] END JP4D MEGAHIT
+[2026-07-18 13:24:07 +0700] START JP4D AMRFinderPlus: amrfinder -n /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/assemblies/JP4D/final.contigs.fa --plus --threads 16 --database /tmp/amrfinderplus/latest -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/tables/JP4D.amrfinder.tsv
+Running: amrfinder -n /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/assemblies/JP4D/final.contigs.fa --plus --threads 16 --database /tmp/amrfinderplus/latest -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/03_AMR_gene_detection/tables/JP4D.amrfinder.tsv
+Software directory: /mnt/Suran_database/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/.conda_env/bin/
+Software version: 4.2.7
+Database directory: /tmp/amrfinderplus/2026-05-15.1
+Database version: 2026-05-15.1
+AMRFinder translated nucleotide search
+  - include -O ORGANISM, --organism ORGANISM option to add mutation searches and suppress common proteins
+Running blastx
+Making report
+amrfinder took 69 seconds to complete
+[2026-07-18 13:25:16 +0700] END JP4D AMRFinderPlus
+[2026-07-18 13:25:16 +0700] AMR-detection step complete

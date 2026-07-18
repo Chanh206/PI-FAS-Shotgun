@@ -1,0 +1,2 @@
+sample	gene	class	subclass	contig	start	stop	length_bp	overlapping_alignments	mean_depth	median_depth	min_depth	max_depth	breadth_1x_pct	breadth_5x_pct	breadth_10x_pct
+JC1A	catA1	PHENICOL	CHLORAMPHENICOL	k141_210	933	1589	657	17	3.992	3	2	8	100.0	29.376	0.0
