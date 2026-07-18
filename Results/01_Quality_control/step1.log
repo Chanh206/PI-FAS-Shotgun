@@ -1,0 +1,291 @@
+[2026-07-18 13:06:41 +0700] Command: Scripts/01_quality_control.sh /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/step1.log
+[2026-07-18 13:06:42 +0700] Host: admin01-123456789; threads=16
+[2026-07-18 13:06:42 +0700] Processing JC1A; subsample_pairs=0 (0 means all pairs)
+[2026-07-18 13:06:42 +0700] START JC1A raw FastQC: fastqc --threads 16 --outdir /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/plots/FastQC_raw/JC1A /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JC1A_R1.fastqsanger.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JC1A_R2.fastqsanger.gz
+application/gzip
+application/gzip
+Started analysis of JC1A_R1.fastqsanger.gz
+Approx 5% complete for JC1A_R1.fastqsanger.gz
+Approx 10% complete for JC1A_R1.fastqsanger.gz
+Approx 15% complete for JC1A_R1.fastqsanger.gz
+Started analysis of JC1A_R2.fastqsanger.gz
+Approx 20% complete for JC1A_R1.fastqsanger.gz
+Approx 5% complete for JC1A_R2.fastqsanger.gz
+Approx 25% complete for JC1A_R1.fastqsanger.gz
+Approx 10% complete for JC1A_R2.fastqsanger.gz
+Approx 30% complete for JC1A_R1.fastqsanger.gz
+Approx 15% complete for JC1A_R2.fastqsanger.gz
+Approx 35% complete for JC1A_R1.fastqsanger.gz
+Approx 20% complete for JC1A_R2.fastqsanger.gz
+Approx 40% complete for JC1A_R1.fastqsanger.gz
+Approx 25% complete for JC1A_R2.fastqsanger.gz
+Approx 45% complete for JC1A_R1.fastqsanger.gz
+Approx 30% complete for JC1A_R2.fastqsanger.gz
+Approx 50% complete for JC1A_R1.fastqsanger.gz
+Approx 35% complete for JC1A_R2.fastqsanger.gz
+Approx 55% complete for JC1A_R1.fastqsanger.gz
+Approx 40% complete for JC1A_R2.fastqsanger.gz
+Approx 60% complete for JC1A_R1.fastqsanger.gz
+Approx 45% complete for JC1A_R2.fastqsanger.gz
+Approx 65% complete for JC1A_R1.fastqsanger.gz
+Approx 50% complete for JC1A_R2.fastqsanger.gz
+Approx 70% complete for JC1A_R1.fastqsanger.gz
+Approx 55% complete for JC1A_R2.fastqsanger.gz
+Approx 75% complete for JC1A_R1.fastqsanger.gz
+Approx 60% complete for JC1A_R2.fastqsanger.gz
+Approx 80% complete for JC1A_R1.fastqsanger.gz
+Approx 65% complete for JC1A_R2.fastqsanger.gz
+Approx 85% complete for JC1A_R1.fastqsanger.gz
+Approx 70% complete for JC1A_R2.fastqsanger.gz
+Approx 75% complete for JC1A_R2.fastqsanger.gz
+Approx 90% complete for JC1A_R1.fastqsanger.gz
+Approx 80% complete for JC1A_R2.fastqsanger.gz
+Approx 95% complete for JC1A_R1.fastqsanger.gz
+Approx 85% complete for JC1A_R2.fastqsanger.gz
+Analysis complete for JC1A_R1.fastqsanger.gz
+Approx 90% complete for JC1A_R2.fastqsanger.gz
+Approx 95% complete for JC1A_R2.fastqsanger.gz
+Analysis complete for JC1A_R2.fastqsanger.gz
+[2026-07-18 13:06:47 +0700] END JC1A raw FastQC
+[2026-07-18 13:06:47 +0700] START JC1A fastp: fastp --in1 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JC1A_R1.fastqsanger.gz --in2 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JC1A_R2.fastqsanger.gz --out1 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R1.clean.fastq.gz --out2 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R2.clean.fastq.gz --json /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/tables/JC1A.fastp.json --html /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/plots/JC1A.fastp.html --thread 16 --detect_adapter_for_pe --correction --cut_right --cut_right_window_size 4 --cut_right_mean_quality 20 --qualified_quality_phred 20 --unqualified_percent_limit 40 --n_base_limit 5 --length_required 50
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 137139
+total bases: 29281423
+Q20 bases: 27822651(95.0181%)
+Q30 bases: 26698459(91.1788%)
+
+Read2 before filtering:
+total reads: 137139
+total bases: 24667491
+Q20 bases: 22051418(89.3947%)
+Q30 bases: 20756191(84.1439%)
+
+Read1 after filtering:
+total reads: 101169
+total bases: 20328846
+Q20 bases: 20064535(98.6998%)
+Q30 bases: 19748389(97.1447%)
+
+Read2 after filtering:
+total reads: 101169
+total bases: 18349932
+Q20 bases: 17859733(97.3286%)
+Q30 bases: 17432739(95.0017%)
+
+Filtering result:
+reads passed filter: 202338
+reads failed due to low quality: 6822
+reads failed due to too many N: 2
+reads failed due to too short: 65116
+reads with adapter trimmed: 1092
+bases trimmed due to adapters: 14851
+reads corrected by overlap analysis: 9449
+bases corrected by overlap analysis: 10585
+
+Duplication rate: 23.3544%
+
+Insert size peak (evaluated by paired-end reads): 251
+
+JSON report: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/tables/JC1A.fastp.json
+HTML report: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/plots/JC1A.fastp.html
+
+fastp --in1 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JC1A_R1.fastqsanger.gz --in2 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JC1A_R2.fastqsanger.gz --out1 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R1.clean.fastq.gz --out2 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R2.clean.fastq.gz --json /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/tables/JC1A.fastp.json --html /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/plots/JC1A.fastp.html --thread 16 --detect_adapter_for_pe --correction --cut_right --cut_right_window_size 4 --cut_right_mean_quality 20 --qualified_quality_phred 20 --unqualified_percent_limit 40 --n_base_limit 5 --length_required 50 
+fastp v0.24.0, time used: 13 seconds
+[2026-07-18 13:07:00 +0700] END JC1A fastp
+[2026-07-18 13:07:00 +0700] START JC1A clean FastQC: fastqc --threads 16 --outdir /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/plots/FastQC_clean/JC1A /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R2.clean.fastq.gz
+application/gzip
+application/gzip
+Started analysis of JC1A_R1.clean.fastq.gz
+Approx 5% complete for JC1A_R1.clean.fastq.gz
+Approx 10% complete for JC1A_R1.clean.fastq.gz
+Approx 15% complete for JC1A_R1.clean.fastq.gz
+Approx 20% complete for JC1A_R1.clean.fastq.gz
+Approx 25% complete for JC1A_R1.clean.fastq.gz
+Started analysis of JC1A_R2.clean.fastq.gz
+Approx 30% complete for JC1A_R1.clean.fastq.gz
+Approx 5% complete for JC1A_R2.clean.fastq.gz
+Approx 35% complete for JC1A_R1.clean.fastq.gz
+Approx 10% complete for JC1A_R2.clean.fastq.gz
+Approx 40% complete for JC1A_R1.clean.fastq.gz
+Approx 15% complete for JC1A_R2.clean.fastq.gz
+Approx 45% complete for JC1A_R1.clean.fastq.gz
+Approx 20% complete for JC1A_R2.clean.fastq.gz
+Approx 50% complete for JC1A_R1.clean.fastq.gz
+Approx 25% complete for JC1A_R2.clean.fastq.gz
+Approx 55% complete for JC1A_R1.clean.fastq.gz
+Approx 30% complete for JC1A_R2.clean.fastq.gz
+Approx 60% complete for JC1A_R1.clean.fastq.gz
+Approx 35% complete for JC1A_R2.clean.fastq.gz
+Approx 65% complete for JC1A_R1.clean.fastq.gz
+Approx 40% complete for JC1A_R2.clean.fastq.gz
+Approx 45% complete for JC1A_R2.clean.fastq.gz
+Approx 70% complete for JC1A_R1.clean.fastq.gz
+Approx 50% complete for JC1A_R2.clean.fastq.gz
+Approx 75% complete for JC1A_R1.clean.fastq.gz
+Approx 55% complete for JC1A_R2.clean.fastq.gz
+Approx 80% complete for JC1A_R1.clean.fastq.gz
+Approx 60% complete for JC1A_R2.clean.fastq.gz
+Approx 85% complete for JC1A_R1.clean.fastq.gz
+Approx 65% complete for JC1A_R2.clean.fastq.gz
+Approx 90% complete for JC1A_R1.clean.fastq.gz
+Approx 70% complete for JC1A_R2.clean.fastq.gz
+Approx 95% complete for JC1A_R1.clean.fastq.gz
+Approx 75% complete for JC1A_R2.clean.fastq.gz
+Analysis complete for JC1A_R1.clean.fastq.gz
+Approx 80% complete for JC1A_R2.clean.fastq.gz
+Approx 85% complete for JC1A_R2.clean.fastq.gz
+Approx 90% complete for JC1A_R2.clean.fastq.gz
+Approx 95% complete for JC1A_R2.clean.fastq.gz
+Analysis complete for JC1A_R2.clean.fastq.gz
+[2026-07-18 13:07:03 +0700] END JC1A clean FastQC
+[2026-07-18 13:07:10 +0700] Processing JP4D; subsample_pairs=0 (0 means all pairs)
+[2026-07-18 13:07:10 +0700] START JP4D raw FastQC: fastqc --threads 16 --outdir /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/plots/FastQC_raw/JP4D /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JP4D_R1.fastqsanger.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JP4D_R2.fastqsanger.gz
+application/gzip
+application/gzip
+Started analysis of JP4D_R1.fastqsanger.gz
+Started analysis of JP4D_R2.fastqsanger.gz
+Approx 5% complete for JP4D_R1.fastqsanger.gz
+Approx 5% complete for JP4D_R2.fastqsanger.gz
+Approx 10% complete for JP4D_R1.fastqsanger.gz
+Approx 10% complete for JP4D_R2.fastqsanger.gz
+Approx 15% complete for JP4D_R1.fastqsanger.gz
+Approx 15% complete for JP4D_R2.fastqsanger.gz
+Approx 20% complete for JP4D_R1.fastqsanger.gz
+Approx 20% complete for JP4D_R2.fastqsanger.gz
+Approx 25% complete for JP4D_R1.fastqsanger.gz
+Approx 25% complete for JP4D_R2.fastqsanger.gz
+Approx 30% complete for JP4D_R1.fastqsanger.gz
+Approx 30% complete for JP4D_R2.fastqsanger.gz
+Approx 35% complete for JP4D_R1.fastqsanger.gz
+Approx 35% complete for JP4D_R2.fastqsanger.gz
+Approx 40% complete for JP4D_R1.fastqsanger.gz
+Approx 40% complete for JP4D_R2.fastqsanger.gz
+Approx 45% complete for JP4D_R1.fastqsanger.gz
+Approx 45% complete for JP4D_R2.fastqsanger.gz
+Approx 50% complete for JP4D_R1.fastqsanger.gz
+Approx 50% complete for JP4D_R2.fastqsanger.gz
+Approx 55% complete for JP4D_R1.fastqsanger.gz
+Approx 55% complete for JP4D_R2.fastqsanger.gz
+Approx 60% complete for JP4D_R1.fastqsanger.gz
+Approx 60% complete for JP4D_R2.fastqsanger.gz
+Approx 65% complete for JP4D_R1.fastqsanger.gz
+Approx 65% complete for JP4D_R2.fastqsanger.gz
+Approx 70% complete for JP4D_R1.fastqsanger.gz
+Approx 70% complete for JP4D_R2.fastqsanger.gz
+Approx 75% complete for JP4D_R1.fastqsanger.gz
+Approx 75% complete for JP4D_R2.fastqsanger.gz
+Approx 80% complete for JP4D_R1.fastqsanger.gz
+Approx 80% complete for JP4D_R2.fastqsanger.gz
+Approx 85% complete for JP4D_R1.fastqsanger.gz
+Approx 85% complete for JP4D_R2.fastqsanger.gz
+Approx 90% complete for JP4D_R1.fastqsanger.gz
+Approx 90% complete for JP4D_R2.fastqsanger.gz
+Approx 95% complete for JP4D_R1.fastqsanger.gz
+Approx 95% complete for JP4D_R2.fastqsanger.gz
+Analysis complete for JP4D_R1.fastqsanger.gz
+Analysis complete for JP4D_R2.fastqsanger.gz
+[2026-07-18 13:07:27 +0700] END JP4D raw FastQC
+[2026-07-18 13:07:27 +0700] START JP4D fastp: fastp --in1 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JP4D_R1.fastqsanger.gz --in2 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JP4D_R2.fastqsanger.gz --out1 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R1.clean.fastq.gz --out2 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R2.clean.fastq.gz --json /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/tables/JP4D.fastp.json --html /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/plots/JP4D.fastp.html --thread 16 --detect_adapter_for_pe --correction --cut_right --cut_right_window_size 4 --cut_right_mean_quality 20 --qualified_quality_phred 20 --unqualified_percent_limit 40 --n_base_limit 5 --length_required 50
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+No adapter detected for read2
+
+Read1 before filtering:
+total reads: 1116049
+total bases: 257502499
+Q20 bases: 248881387(96.652%)
+Q30 bases: 243501290(94.5627%)
+
+Read2 before filtering:
+total reads: 1116049
+total bases: 240406797
+Q20 bases: 218309494(90.8084%)
+Q30 bases: 207839999(86.4535%)
+
+Read1 after filtering:
+total reads: 926912
+total bases: 208086253
+Q20 bases: 206167669(99.078%)
+Q30 bases: 204458818(98.2568%)
+
+Read2 after filtering:
+total reads: 926912
+total bases: 183036243
+Q20 bases: 177813849(97.1468%)
+Q30 bases: 174662920(95.4253%)
+
+Filtering result:
+reads passed filter: 1853824
+reads failed due to low quality: 26438
+reads failed due to too many N: 0
+reads failed due to too short: 351836
+reads with adapter trimmed: 11740
+bases trimmed due to adapters: 304805
+reads corrected by overlap analysis: 41413
+bases corrected by overlap analysis: 47181
+
+Duplication rate: 0.0214148%
+
+Insert size peak (evaluated by paired-end reads): 251
+
+JSON report: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/tables/JP4D.fastp.json
+HTML report: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/plots/JP4D.fastp.html
+
+fastp --in1 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JP4D_R1.fastqsanger.gz --in2 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/raw_data/JP4D_R2.fastqsanger.gz --out1 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R1.clean.fastq.gz --out2 /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R2.clean.fastq.gz --json /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/tables/JP4D.fastp.json --html /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/plots/JP4D.fastp.html --thread 16 --detect_adapter_for_pe --correction --cut_right --cut_right_window_size 4 --cut_right_mean_quality 20 --qualified_quality_phred 20 --unqualified_percent_limit 40 --n_base_limit 5 --length_required 50 
+fastp v0.24.0, time used: 24 seconds
+[2026-07-18 13:07:51 +0700] END JP4D fastp
+[2026-07-18 13:07:51 +0700] START JP4D clean FastQC: fastqc --threads 16 --outdir /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/plots/FastQC_clean/JP4D /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R2.clean.fastq.gz
+application/gzip
+application/gzip
+Started analysis of JP4D_R1.clean.fastq.gz
+Started analysis of JP4D_R2.clean.fastq.gz
+Approx 5% complete for JP4D_R1.clean.fastq.gz
+Approx 5% complete for JP4D_R2.clean.fastq.gz
+Approx 10% complete for JP4D_R1.clean.fastq.gz
+Approx 10% complete for JP4D_R2.clean.fastq.gz
+Approx 15% complete for JP4D_R1.clean.fastq.gz
+Approx 15% complete for JP4D_R2.clean.fastq.gz
+Approx 20% complete for JP4D_R1.clean.fastq.gz
+Approx 20% complete for JP4D_R2.clean.fastq.gz
+Approx 25% complete for JP4D_R1.clean.fastq.gz
+Approx 25% complete for JP4D_R2.clean.fastq.gz
+Approx 30% complete for JP4D_R1.clean.fastq.gz
+Approx 30% complete for JP4D_R2.clean.fastq.gz
+Approx 35% complete for JP4D_R1.clean.fastq.gz
+Approx 35% complete for JP4D_R2.clean.fastq.gz
+Approx 40% complete for JP4D_R2.clean.fastq.gz
+Approx 40% complete for JP4D_R1.clean.fastq.gz
+Approx 45% complete for JP4D_R2.clean.fastq.gz
+Approx 45% complete for JP4D_R1.clean.fastq.gz
+Approx 50% complete for JP4D_R2.clean.fastq.gz
+Approx 50% complete for JP4D_R1.clean.fastq.gz
+Approx 55% complete for JP4D_R2.clean.fastq.gz
+Approx 55% complete for JP4D_R1.clean.fastq.gz
+Approx 60% complete for JP4D_R2.clean.fastq.gz
+Approx 60% complete for JP4D_R1.clean.fastq.gz
+Approx 65% complete for JP4D_R2.clean.fastq.gz
+Approx 65% complete for JP4D_R1.clean.fastq.gz
+Approx 70% complete for JP4D_R2.clean.fastq.gz
+Approx 70% complete for JP4D_R1.clean.fastq.gz
+Approx 75% complete for JP4D_R2.clean.fastq.gz
+Approx 75% complete for JP4D_R1.clean.fastq.gz
+Approx 80% complete for JP4D_R2.clean.fastq.gz
+Approx 80% complete for JP4D_R1.clean.fastq.gz
+Approx 85% complete for JP4D_R2.clean.fastq.gz
+Approx 85% complete for JP4D_R1.clean.fastq.gz
+Approx 90% complete for JP4D_R2.clean.fastq.gz
+Approx 90% complete for JP4D_R1.clean.fastq.gz
+Approx 95% complete for JP4D_R2.clean.fastq.gz
+Approx 95% complete for JP4D_R1.clean.fastq.gz
+Analysis complete for JP4D_R2.clean.fastq.gz
+Analysis complete for JP4D_R1.clean.fastq.gz
+[2026-07-18 13:08:04 +0700] END JP4D clean FastQC
+[2026-07-18 13:08:11 +0700] Quality-control step complete

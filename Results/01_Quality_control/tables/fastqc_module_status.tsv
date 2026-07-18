@@ -1,0 +1,89 @@
+stage	file	module	status
+raw	JC1A_R1.fastqsanger.gz	Basic Statistics	PASS
+raw	JC1A_R1.fastqsanger.gz	Per base sequence quality	PASS
+raw	JC1A_R1.fastqsanger.gz	Per tile sequence quality	PASS
+raw	JC1A_R1.fastqsanger.gz	Per sequence quality scores	PASS
+raw	JC1A_R1.fastqsanger.gz	Per base sequence content	WARN
+raw	JC1A_R1.fastqsanger.gz	Per sequence GC content	FAIL
+raw	JC1A_R1.fastqsanger.gz	Per base N content	PASS
+raw	JC1A_R1.fastqsanger.gz	Sequence Length Distribution	WARN
+raw	JC1A_R1.fastqsanger.gz	Sequence Duplication Levels	FAIL
+raw	JC1A_R1.fastqsanger.gz	Overrepresented sequences	PASS
+raw	JC1A_R1.fastqsanger.gz	Adapter Content	PASS
+raw	JC1A_R2.fastqsanger.gz	Basic Statistics	PASS
+raw	JC1A_R2.fastqsanger.gz	Per base sequence quality	PASS
+raw	JC1A_R2.fastqsanger.gz	Per tile sequence quality	PASS
+raw	JC1A_R2.fastqsanger.gz	Per sequence quality scores	PASS
+raw	JC1A_R2.fastqsanger.gz	Per base sequence content	FAIL
+raw	JC1A_R2.fastqsanger.gz	Per sequence GC content	FAIL
+raw	JC1A_R2.fastqsanger.gz	Per base N content	PASS
+raw	JC1A_R2.fastqsanger.gz	Sequence Length Distribution	WARN
+raw	JC1A_R2.fastqsanger.gz	Sequence Duplication Levels	FAIL
+raw	JC1A_R2.fastqsanger.gz	Overrepresented sequences	PASS
+raw	JC1A_R2.fastqsanger.gz	Adapter Content	PASS
+raw	JP4D_R1.fastqsanger.gz	Basic Statistics	PASS
+raw	JP4D_R1.fastqsanger.gz	Per base sequence quality	PASS
+raw	JP4D_R1.fastqsanger.gz	Per tile sequence quality	PASS
+raw	JP4D_R1.fastqsanger.gz	Per sequence quality scores	PASS
+raw	JP4D_R1.fastqsanger.gz	Per base sequence content	FAIL
+raw	JP4D_R1.fastqsanger.gz	Per sequence GC content	WARN
+raw	JP4D_R1.fastqsanger.gz	Per base N content	PASS
+raw	JP4D_R1.fastqsanger.gz	Sequence Length Distribution	WARN
+raw	JP4D_R1.fastqsanger.gz	Sequence Duplication Levels	PASS
+raw	JP4D_R1.fastqsanger.gz	Overrepresented sequences	PASS
+raw	JP4D_R1.fastqsanger.gz	Adapter Content	PASS
+raw	JP4D_R2.fastqsanger.gz	Basic Statistics	PASS
+raw	JP4D_R2.fastqsanger.gz	Per base sequence quality	PASS
+raw	JP4D_R2.fastqsanger.gz	Per tile sequence quality	PASS
+raw	JP4D_R2.fastqsanger.gz	Per sequence quality scores	PASS
+raw	JP4D_R2.fastqsanger.gz	Per base sequence content	FAIL
+raw	JP4D_R2.fastqsanger.gz	Per sequence GC content	FAIL
+raw	JP4D_R2.fastqsanger.gz	Per base N content	PASS
+raw	JP4D_R2.fastqsanger.gz	Sequence Length Distribution	WARN
+raw	JP4D_R2.fastqsanger.gz	Sequence Duplication Levels	PASS
+raw	JP4D_R2.fastqsanger.gz	Overrepresented sequences	PASS
+raw	JP4D_R2.fastqsanger.gz	Adapter Content	PASS
+clean	JC1A_R1.clean.fastq.gz	Basic Statistics	PASS
+clean	JC1A_R1.clean.fastq.gz	Per base sequence quality	PASS
+clean	JC1A_R1.clean.fastq.gz	Per tile sequence quality	PASS
+clean	JC1A_R1.clean.fastq.gz	Per sequence quality scores	PASS
+clean	JC1A_R1.clean.fastq.gz	Per base sequence content	WARN
+clean	JC1A_R1.clean.fastq.gz	Per sequence GC content	FAIL
+clean	JC1A_R1.clean.fastq.gz	Per base N content	PASS
+clean	JC1A_R1.clean.fastq.gz	Sequence Length Distribution	WARN
+clean	JC1A_R1.clean.fastq.gz	Sequence Duplication Levels	FAIL
+clean	JC1A_R1.clean.fastq.gz	Overrepresented sequences	PASS
+clean	JC1A_R1.clean.fastq.gz	Adapter Content	PASS
+clean	JC1A_R2.clean.fastq.gz	Basic Statistics	PASS
+clean	JC1A_R2.clean.fastq.gz	Per base sequence quality	PASS
+clean	JC1A_R2.clean.fastq.gz	Per tile sequence quality	PASS
+clean	JC1A_R2.clean.fastq.gz	Per sequence quality scores	PASS
+clean	JC1A_R2.clean.fastq.gz	Per base sequence content	FAIL
+clean	JC1A_R2.clean.fastq.gz	Per sequence GC content	FAIL
+clean	JC1A_R2.clean.fastq.gz	Per base N content	PASS
+clean	JC1A_R2.clean.fastq.gz	Sequence Length Distribution	WARN
+clean	JC1A_R2.clean.fastq.gz	Sequence Duplication Levels	FAIL
+clean	JC1A_R2.clean.fastq.gz	Overrepresented sequences	PASS
+clean	JC1A_R2.clean.fastq.gz	Adapter Content	PASS
+clean	JP4D_R1.clean.fastq.gz	Basic Statistics	PASS
+clean	JP4D_R1.clean.fastq.gz	Per base sequence quality	PASS
+clean	JP4D_R1.clean.fastq.gz	Per tile sequence quality	PASS
+clean	JP4D_R1.clean.fastq.gz	Per sequence quality scores	PASS
+clean	JP4D_R1.clean.fastq.gz	Per base sequence content	FAIL
+clean	JP4D_R1.clean.fastq.gz	Per sequence GC content	WARN
+clean	JP4D_R1.clean.fastq.gz	Per base N content	PASS
+clean	JP4D_R1.clean.fastq.gz	Sequence Length Distribution	WARN
+clean	JP4D_R1.clean.fastq.gz	Sequence Duplication Levels	PASS
+clean	JP4D_R1.clean.fastq.gz	Overrepresented sequences	PASS
+clean	JP4D_R1.clean.fastq.gz	Adapter Content	PASS
+clean	JP4D_R2.clean.fastq.gz	Basic Statistics	PASS
+clean	JP4D_R2.clean.fastq.gz	Per base sequence quality	PASS
+clean	JP4D_R2.clean.fastq.gz	Per tile sequence quality	PASS
+clean	JP4D_R2.clean.fastq.gz	Per sequence quality scores	PASS
+clean	JP4D_R2.clean.fastq.gz	Per base sequence content	FAIL
+clean	JP4D_R2.clean.fastq.gz	Per sequence GC content	FAIL
+clean	JP4D_R2.clean.fastq.gz	Per base N content	PASS
+clean	JP4D_R2.clean.fastq.gz	Sequence Length Distribution	WARN
+clean	JP4D_R2.clean.fastq.gz	Sequence Duplication Levels	PASS
+clean	JP4D_R2.clean.fastq.gz	Overrepresented sequences	PASS
+clean	JP4D_R2.clean.fastq.gz	Adapter Content	PASS
