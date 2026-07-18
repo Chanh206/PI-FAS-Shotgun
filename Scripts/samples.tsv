@@ -1,0 +1,4 @@
+sample_id	r1_file	r2_file	run	subsample_pairs	description
+JC1A	JC1A_R1.fastqsanger.gz	JC1A_R2.fastqsanger.gz	1	0	Required control mesocosm sediment sample
+JP4D	JP4D_R1.fastqsanger.gz	JP4D_R2.fastqsanger.gz	1	0	Optional fertilized pond water sample; set run=1 to enable
+

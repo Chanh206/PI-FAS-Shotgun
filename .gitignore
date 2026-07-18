@@ -1,0 +1,13 @@
+Databases/
+.conda_env/
+.conda_pkgs/
+Scripts/helpers/__pycache__/
+*.pyc
+raw_data/
+Results/01_Quality_control/clean_reads/
+Results/02_Taxonomic_profiling/tables/*.classifications.tsv
+Results/02c_Human_signal_validation/tables/*.bam
+Results/02c_Human_signal_validation/tables/*.bam.bai
+Results/03_AMR_gene_detection/assemblies/
+Results/03b_AMR_read_support/tables/*.bam
+Results/03b_AMR_read_support/tables/*.bam.bai
