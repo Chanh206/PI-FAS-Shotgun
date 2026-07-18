@@ -1,0 +1,7 @@
+sample	rank	phylum	fraction_of_query_pct	fraction_within_assigned_pct	containment_ani
+JC1A	1	Desulfobacterota	0.368421	100.0	0.8346319043919315
+JP4D	1	Pseudomonadota	2.059778	82.8482	0.8822813714234173
+JP4D	2	Bacteroidota	0.247453	9.9531	0.8239846999042477
+JP4D	3	Chlamydiota	0.129174	5.1956	0.8068858175957515
+JP4D	4	Cyanobacteriota	0.026457	1.0642	0.7666519379683332
+JP4D	5	Bdellovibrionota	0.023345	0.939	0.7635628052831975

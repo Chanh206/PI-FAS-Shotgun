@@ -1,0 +1,23 @@
+	Command being timed: "sourmash tax metagenome -g /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02b_Sourmash_taxonomic_profiling/tables/JP4D.gather.csv -t /mnt/Suran_database/References/For_WGS/sourmash/gtdb-rs226.lineages.csv --use-abundances -F csv_summary kreport -o JP4D --output-dir /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02b_Sourmash_taxonomic_profiling/tables"
+	User time (seconds): 25.13
+	System time (seconds): 0.86
+	Percent of CPU this job got: 168%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 993052
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 516249
+	Voluntary context switches: 174
+	Involuntary context switches: 995
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

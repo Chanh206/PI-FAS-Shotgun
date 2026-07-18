@@ -1,0 +1,47 @@
+100.00	2609	0	R	1	root
+100.00	2609	0	R1	131567	  cellular organisms
+86.81	2264	0	R2	2759	    Eukaryota
+86.81	2264	0	R3	33154	      Opisthokonta
+86.81	2264	0	K	33208	        Metazoa
+86.81	2264	0	K1	6072	          Eumetazoa
+86.81	2264	0	K2	33213	            Bilateria
+86.81	2264	0	K3	33511	              Deuterostomia
+86.81	2264	0	P	7711	                Chordata
+86.81	2264	0	P1	89593	                  Craniata
+86.81	2264	0	P2	7742	                    Vertebrata
+86.81	2264	0	P3	7776	                      Gnathostomata
+86.81	2264	0	P4	117570	                        Teleostomi
+86.81	2264	0	P5	117571	                          Euteleostomi
+86.81	2264	0	P6	8287	                            Sarcopterygii
+86.81	2264	0	P7	1338369	                              Dipnotetrapodomorpha
+86.81	2264	0	P8	32523	                                Tetrapoda
+86.81	2264	0	P9	32524	                                  Amniota
+86.81	2264	0	C	40674	                                    Mammalia
+86.81	2264	0	C1	32525	                                      Theria
+86.81	2264	0	C2	9347	                                        Eutheria
+86.81	2264	0	C3	1437010	                                          Boreoeutheria
+86.81	2264	0	C4	314146	                                            Euarchontoglires
+86.81	2264	0	O	9443	                                              Primates
+86.81	2264	0	O1	376913	                                                Haplorrhini
+86.81	2264	0	O2	314293	                                                  Simiiformes
+86.81	2264	0	O3	9526	                                                    Catarrhini
+86.81	2264	0	O4	314295	                                                      Hominoidea
+86.81	2264	0	F	9604	                                                        Hominidae
+86.81	2264	0	F1	207598	                                                          Homininae
+86.81	2264	0	G	9605	                                                            Homo
+86.81	2264	2264	S	9606	                                                              Homo sapiens
+13.19	344	0	R2	2	    Bacteria
+11.82	308	0	K	3379134	      Pseudomonadati
+11.82	308	0	P	1224	        Pseudomonadota
+11.82	308	0	C	28216	          Betaproteobacteria
+11.82	308	0	O	80840	            Burkholderiales
+11.82	308	0	F	80864	              Comamonadaceae
+11.82	308	0	G	80865	                Delftia
+11.82	308	308	S	80866	                  Delftia acidovorans
+1.37	35	0	K	1783272	      Bacillati
+1.37	35	0	P	201174	        Actinomycetota
+1.37	35	0	C	1760	          Actinomycetes
+1.37	35	0	O	85009	            Propionibacteriales
+1.37	35	0	F	31957	              Propionibacteriaceae
+1.37	35	0	G	1912216	                Cutibacterium
+1.37	35	35	S	1747	                  Cutibacterium acnes

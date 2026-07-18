@@ -1,0 +1,23 @@
+	Command being timed: "bracken -d /tmp/k2_standard_08_GB_20260626 -i /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.report.tsv -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.bracken.S.tsv -w /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.bracken.S.report.tsv -r 200 -l S -t 10"
+	User time (seconds): 0.53
+	System time (seconds): 0.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 44928
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 11299
+	Voluntary context switches: 10
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

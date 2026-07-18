@@ -1,0 +1,23 @@
+	Command being timed: "bash -o pipefail -c minimap2 -ax sr -t "$5" "$1" "$2" "$3" | samtools view -@ "$5" -b - | samtools sort -@ "$5" -o "$4" - _ /mnt/Suran_database/References/GRCh38.mmi /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R2.clean.fastq.gz /tmp/pi_fas_JP4D_human_2728428.bam 16"
+	User time (seconds): 139.65
+	System time (seconds): 11.19
+	Percent of CPU this job got: 805%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8242464
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 2872984
+	Voluntary context switches: 55899
+	Involuntary context switches: 466
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 517680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

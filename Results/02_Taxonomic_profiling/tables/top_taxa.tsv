@@ -1,0 +1,15 @@
+sample	taxonomic_level	rank	taxon	taxonomy_id	estimated_pairs	abundance_within_classified_pct	abundance_of_all_clean_pairs_pct
+JC1A	G	1	Homo	9605	2264	82.718	2.3036
+JC1A	G	2	Delftia	80865	305	11.144	0.3103
+JC1A	G	3	Stenotrophomonas	40323	46	1.681	0.0468
+JC1A	G	4	Cutibacterium	1912216	35	1.279	0.0356
+JC1A	G	5	Geobacter	28231	25	0.913	0.0254
+JC1A	G	6	Streptococcus	1301	22	0.804	0.0224
+JC1A	G	7	Bradyrhizobium	374	16	0.585	0.0163
+JC1A	G	8	Cloacibacterium	501783	13	0.475	0.0132
+JC1A	G	9	Capnocytophaga	1016	10	0.365	0.0102
+JC1A	S	1	Homo sapiens	9606	2264	86.777	2.3036
+JC1A	S	2	Delftia acidovorans	80866	308	11.805	0.3134
+JC1A	S	3	Cutibacterium acnes	1747	35	1.342	0.0356
+JP4D	G	1	Homo	9605	445	100.0	0.0481
+JP4D	S	1	Homo sapiens	9606	445	100.0	0.0481

@@ -1,0 +1,4 @@
+name	taxonomy_id	taxonomy_lvl	kraken_assigned_reads	added_reads	new_est_reads	fraction_total_reads
+Homo sapiens	9606	S	2117	147	2264	0.86777
+Delftia acidovorans	80866	S	21	287	308	0.11805
+Cutibacterium acnes	1747	S	11	24	35	0.01342

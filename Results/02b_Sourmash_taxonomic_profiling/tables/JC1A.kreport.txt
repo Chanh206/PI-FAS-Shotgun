@@ -1,0 +1,8 @@
+99.92	31750000	31750000	U		unclassified
+0.08	25000	0	D		d__Bacteria
+0.08	25000	0	P		p__Desulfobacterota
+0.08	25000	0	C		c__Desulfuromonadia
+0.08	25000	0	O		o__Geobacterales
+0.08	25000	0	F		f__Geobacteraceae
+0.08	25000	0	G		g__Geobacter
+0.08	25000	25000	S		s__Geobacter sulfurreducens

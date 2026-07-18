@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="628" viewBox="0 0 1320 628" role="img" aria-labelledby="ptitle pdesc">
+<title id="ptitle">sourmash GTDB phylum-level profile</title>
+<desc id="pdesc">Phylum-level fractions of the complete query, with assigned-fraction percentages.</desc>
+<style>
+        text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#172033}
+        .title{font-size:25px;font-weight:700}.subtitle{font-size:13px;fill:#526174}
+        .panel-title{font-size:18px;font-weight:700}.taxon{font-size:14px;font-style:italic}
+        .value{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+        .secondary{font-size:12px;fill:#526174}.tick{font-size:11px;fill:#64748b}
+        .grid{stroke:#dbe4ee;stroke-width:1}
+        </style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="32" y="40" class="title">sourmash + GTDB RS226 — phylum-level profile</text>
+<text x="32" y="66" class="subtitle">Shared x-axis = fraction of the complete query. Percent within assigned is shown as context and is not normalized silently.</text>
+<rect x="24" y="88" width="1272" height="152" rx="12" fill="#f8fafc" stroke="#dbe4ee"/>
+<circle cx="48" cy="118" r="6" fill="#7c3aed"/>
+<text x="63" y="124" class="panel-title">JC1A</text>
+<text x="150" y="122" class="subtitle">Assigned at phylum level: 0.3684% of query</text>
+<line x1="430.0" y1="154" x2="430.0" y2="212" class="grid"/>
+<text x="430.0" y="147" text-anchor="middle" class="tick">0.0000%</text>
+<line x1="580.0" y1="154" x2="580.0" y2="212" class="grid"/>
+<text x="580.0" y="147" text-anchor="middle" class="tick">0.6250%</text>
+<line x1="730.0" y1="154" x2="730.0" y2="212" class="grid"/>
+<text x="730.0" y="147" text-anchor="middle" class="tick">1.2500%</text>
+<line x1="880.0" y1="154" x2="880.0" y2="212" class="grid"/>
+<text x="880.0" y="147" text-anchor="middle" class="tick">1.8750%</text>
+<line x1="1030.0" y1="154" x2="1030.0" y2="212" class="grid"/>
+<text x="1030.0" y="147" text-anchor="middle" class="tick">2.5000%</text>
+<text x="48" y="185" class="taxon">Desulfobacterota</text>
+<rect x="430" y="168" width="88.4" height="23" rx="4" fill="#7c3aed" opacity="0.88"><title>Desulfobacterota: 0.3684% query; 100.0000% within assigned</title></rect>
+<text x="1050" y="184" class="value">0.3684% query</text>
+<text x="1170" y="184" class="secondary">100.0000% assigned</text>
+<rect x="24" y="264" width="1272" height="312" rx="12" fill="#f8fafc" stroke="#dbe4ee"/>
+<circle cx="48" cy="294" r="6" fill="#0891b2"/>
+<text x="63" y="300" class="panel-title">JP4D</text>
+<text x="150" y="298" class="subtitle">Assigned at phylum level: 2.4862% of query</text>
+<line x1="430.0" y1="330" x2="430.0" y2="548" class="grid"/>
+<text x="430.0" y="323" text-anchor="middle" class="tick">0.0000%</text>
+<line x1="580.0" y1="330" x2="580.0" y2="548" class="grid"/>
+<text x="580.0" y="323" text-anchor="middle" class="tick">0.6250%</text>
+<line x1="730.0" y1="330" x2="730.0" y2="548" class="grid"/>
+<text x="730.0" y="323" text-anchor="middle" class="tick">1.2500%</text>
+<line x1="880.0" y1="330" x2="880.0" y2="548" class="grid"/>
+<text x="880.0" y="323" text-anchor="middle" class="tick">1.8750%</text>
+<line x1="1030.0" y1="330" x2="1030.0" y2="548" class="grid"/>
+<text x="1030.0" y="323" text-anchor="middle" class="tick">2.5000%</text>
+<text x="48" y="361" class="taxon">Pseudomonadota</text>
+<rect x="430" y="344" width="494.3" height="23" rx="4" fill="#0891b2" opacity="0.88"><title>Pseudomonadota: 2.0598% query; 82.8482% within assigned</title></rect>
+<text x="1050" y="360" class="value">2.0598% query</text>
+<text x="1170" y="360" class="secondary">82.8482% assigned</text>
+<text x="48" y="401" class="taxon">Bacteroidota</text>
+<rect x="430" y="384" width="59.4" height="23" rx="4" fill="#0891b2" opacity="0.88"><title>Bacteroidota: 0.2475% query; 9.9531% within assigned</title></rect>
+<text x="1050" y="400" class="value">0.2475% query</text>
+<text x="1170" y="400" class="secondary">9.9531% assigned</text>
+<text x="48" y="441" class="taxon">Chlamydiota</text>
+<rect x="430" y="424" width="31.0" height="23" rx="4" fill="#0891b2" opacity="0.88"><title>Chlamydiota: 0.1292% query; 5.1956% within assigned</title></rect>
+<text x="1050" y="440" class="value">0.1292% query</text>
+<text x="1170" y="440" class="secondary">5.1956% assigned</text>
+<text x="48" y="481" class="taxon">Cyanobacteriota</text>
+<rect x="430" y="464" width="6.3" height="23" rx="4" fill="#0891b2" opacity="0.88"><title>Cyanobacteriota: 0.0265% query; 1.0642% within assigned</title></rect>
+<text x="1050" y="480" class="value">0.0265% query</text>
+<text x="1170" y="480" class="secondary">1.0642% assigned</text>
+<text x="48" y="521" class="taxon">Bdellovibrionota</text>
+<rect x="430" y="504" width="5.6" height="23" rx="4" fill="#0891b2" opacity="0.88"><title>Bdellovibrionota: 0.0233% query; 0.9390% within assigned</title></rect>
+<text x="1050" y="520" class="value">0.0233% query</text>
+<text x="1170" y="520" class="secondary">0.9390% assigned</text>
+</svg>

@@ -1,0 +1,5 @@
+parameter	value
+database	/tmp/k2_standard_08_GB_20260626
+confidence	0.10
+bracken_levels	G,S
+bracken_read_length	200

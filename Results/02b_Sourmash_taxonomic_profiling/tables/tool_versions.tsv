@@ -1,0 +1,27 @@
+sourmash	sourmash 4.9.4
+[K
+== This is sourmash version 4.9.4. ==
+[K== Please cite Irber et. al (2024), doi:10.21105/joss.06830. ==
+
+[Ksourmash version 4.9.4
+[K- loaded from path: /mnt/Suran_database/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/.conda_env/lib/python3.12/site-packages/sourmash/cli
+[K
+[Kkhmer version: None (internal Nodegraph)
+[K
+[Kscreed version 1.2.0
+[K- loaded from path: /mnt/Suran_database/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/.conda_env/lib/python3.12/site-packages/screed
+[K
+[Kthe following plugins are installed:
+[K
+[Kplugin type          from python module             v     entry point name    
+[K-------------------- ------------------------------ ----- --------------------
+[Ksourmash.cli_script  sourmash_plugin_branchwater    0.9.15 check               
+[Ksourmash.cli_script  sourmash_plugin_branchwater    0.9.15 cluster             
+[Ksourmash.cli_script  sourmash_plugin_branchwater    0.9.15 fastgather          
+[Ksourmash.cli_script  sourmash_plugin_branchwater    0.9.15 fastmultigather     
+[Ksourmash.cli_script  sourmash_plugin_branchwater    0.9.15 index               
+[Ksourmash.cli_script  sourmash_plugin_branchwater    0.9.15 manysearch          
+[Ksourmash.cli_script  sourmash_plugin_branchwater    0.9.15 manysketch          
+[Ksourmash.cli_script  sourmash_plugin_branchwater    0.9.15 multisearch         
+[Ksourmash.cli_script  sourmash_plugin_branchwater    0.9.15 pairwise            
+[Ksourmash.cli_script  sourmash_plugin_branchwater    0.9.15 singlesketch        

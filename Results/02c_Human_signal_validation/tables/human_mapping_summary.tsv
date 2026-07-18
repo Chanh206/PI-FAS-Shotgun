@@ -1,0 +1,3 @@
+sample	total_primary_reads	mapped_primary_reads	mapped_primary_pct	mapq30_primary_reads	mapq30_primary_pct	mapq30_proper_pair_reads	mapq30_proper_pair_pct	interpretation
+JC1A	202338	22899	11.3172	21294	10.52397	20966	10.36187	supported_human_DNA
+JP4D	1853824	14037	0.75719	415	0.02239	381	0.02055	weak_human_signal

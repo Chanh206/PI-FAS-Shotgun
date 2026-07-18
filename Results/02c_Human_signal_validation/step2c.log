@@ -1,0 +1,34 @@
+[2026-07-18 16:17:18 +0700] Command: Scripts/02c_validate_human_signal.sh /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02c_Human_signal_validation /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02c_Human_signal_validation/step2c.log
+[2026-07-18 16:17:18 +0700] Host: admin01-123456789; threads=16
+[2026-07-18 16:17:18 +0700] START JC1A GRCh38 mapping: bash -o pipefail -c minimap2 -ax sr -t "$5" "$1" "$2" "$3" | samtools view -@ "$5" -b - | samtools sort -@ "$5" -o "$4" - _ /mnt/Suran_database/References/GRCh38.mmi /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R2.clean.fastq.gz /tmp/pi_fas_JC1A_human_2728428.bam 16
+[WARNING][1;31m Indexing parameters (-k, -w or -H) overridden by parameters used in the prebuilt index.[0m
+[M::main::8.172*1.00] loaded/built the index for 194 target sequence(s)
+[M::mm_mapopt_update::8.172*1.00] mid_occ = 1000
+[M::mm_idx_stat] kmer size: 15; skip: 10; is_hpc: 0; #seq: 194
+[M::mm_idx_stat::9.038*1.00] distinct minimizers: 100159079 (38.79% are singletons); average occurrences: 5.540; average spacing: 5.586; total length: 3099750718
+[M::worker_pipeline::10.606*1.83] mapped 202338 sequences
+[M::main] Version: 2.31-r1302
+[M::main] CMD: minimap2 -ax sr -t 16 /mnt/Suran_database/References/GRCh38.mmi /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R2.clean.fastq.gz
+[M::main] Real time: 11.047 sec; CPU: 19.819 sec; Peak RSS: 7.546 GB
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[2026-07-18 16:17:30 +0700] END JC1A GRCh38 mapping
+[2026-07-18 16:17:30 +0700] START JP4D GRCh38 mapping: bash -o pipefail -c minimap2 -ax sr -t "$5" "$1" "$2" "$3" | samtools view -@ "$5" -b - | samtools sort -@ "$5" -o "$4" - _ /mnt/Suran_database/References/GRCh38.mmi /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R2.clean.fastq.gz /tmp/pi_fas_JP4D_human_2728428.bam 16
+[WARNING][1;31m Indexing parameters (-k, -w or -H) overridden by parameters used in the prebuilt index.[0m
+[M::main::8.187*1.00] loaded/built the index for 194 target sequence(s)
+[M::mm_mapopt_update::8.187*1.00] mid_occ = 1000
+[M::mm_idx_stat] kmer size: 15; skip: 10; is_hpc: 0; #seq: 194
+[M::mm_idx_stat::9.044*1.00] distinct minimizers: 100159079 (38.79% are singletons); average occurrences: 5.540; average spacing: 5.586; total length: 3099750718
+[M::worker_pipeline::10.719*2.19] mapped 236828 sequences
+[M::worker_pipeline::11.444*2.91] mapped 236104 sequences
+[M::worker_pipeline::12.306*3.87] mapped 236072 sequences
+[M::worker_pipeline::12.973*4.50] mapped 236308 sequences
+[M::worker_pipeline::13.988*5.11] mapped 238804 sequences
+[M::worker_pipeline::14.866*5.61] mapped 236598 sequences
+[M::worker_pipeline::15.490*6.02] mapped 238102 sequences
+[M::worker_pipeline::16.065*6.12] mapped 195008 sequences
+[M::main] Version: 2.31-r1302
+[M::main] CMD: minimap2 -ax sr -t 16 /mnt/Suran_database/References/GRCh38.mmi /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R2.clean.fastq.gz
+[M::main] Real time: 16.516 sec; CPU: 98.811 sec; Peak RSS: 7.861 GB
+[bam_sort_core] merging from 0 files and 16 in-memory blocks...
+[2026-07-18 16:17:49 +0700] END JP4D GRCh38 mapping
+[2026-07-18 16:17:50 +0700] Human-signal validation complete

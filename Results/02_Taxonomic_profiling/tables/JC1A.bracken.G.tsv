@@ -1,0 +1,10 @@
+name	taxonomy_id	taxonomy_lvl	kraken_assigned_reads	added_reads	new_est_reads	fraction_total_reads
+Homo	9605	G	2117	147	2264	0.82718
+Delftia	80865	G	120	185	305	0.11144
+Stenotrophomonas	40323	G	46	0	46	0.01681
+Bradyrhizobium	374	G	16	0	16	0.00585
+Cloacibacterium	501783	G	13	0	13	0.00475
+Capnocytophaga	1016	G	10	0	10	0.00365
+Geobacter	28231	G	22	3	25	0.00913
+Streptococcus	1301	G	22	0	22	0.00804
+Cutibacterium	1912216	G	26	9	35	0.01279

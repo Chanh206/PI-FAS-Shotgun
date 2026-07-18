@@ -1,0 +1,180 @@
+96.99	326047000	326047000	U		unclassified
+3.01	10122999	0	D		d__Bacteria
+2.55	8562999	0	P		p__Pseudomonadota
+0.35	1173000	0	P		p__Bacteroidota
+0.07	240999	0	P		p__Chlamydiota
+0.03	92000	0	P		p__Bdellovibrionota
+0.02	54000	0	P		p__Cyanobacteriota
+2.11	7098000	0	C		c__Alphaproteobacteria
+0.44	1465000	0	C		c__Gammaproteobacteria
+0.35	1173000	0	C		c__Bacteroidia
+0.07	240999	0	C		c__Chlamydiia
+0.02	54000	0	C		c__Cyanobacteriia
+0.02	54000	0	C		c__Bdellovibrionia
+0.01	38000	0	C		c__Bacteriovoracia
+1.50	5058000	0	O		o__Rhodobacterales
+0.49	1660999	0	O		o__Sphingomonadales
+0.42	1423000	0	O		o__Burkholderiales
+0.28	947000	0	O		o__Chitinophagales
+0.08	255000	0	O		o__Acetobacterales
+0.07	240999	0	O		o__Chlamydiales
+0.07	226000	0	O		o__CAIKAF01
+0.02	68000	0	O		o__Paracaedibacterales
+0.02	56000	0	O		o__Caulobacterales
+0.02	54000	0	O		o__Cyanobacteriales
+0.02	54000	0	O		o__Bdellovibrionales
+0.01	42000	0	O		o__Competibacterales
+0.01	38000	0	O		o__Bacteriovoracales
+1.50	5058000	0	F		f__Rhodobacteraceae
+0.49	1660999	0	F		f__Sphingomonadaceae
+0.42	1423000	0	F		f__Burkholderiaceae
+0.28	947000	0	F		f__Saprospiraceae
+0.08	255000	0	F		f__Acetobacteraceae
+0.07	240999	0	F		f__Simkaniaceae
+0.07	226000	0	F		f__CAIKAF01
+0.02	68000	0	F		f__CAITNM01
+0.02	56000	0	F		f__Maricaulaceae
+0.02	54000	0	F		f__Nostocaceae
+0.02	54000	0	F		f__JAMLIO01
+0.01	42000	0	F		f__Competibacteraceae
+0.01	38000	0	F		f__Bacteriovoracaceae
+0.53	1769000	0	G		g__Meridianimarinicoccus
+0.47	1580999	0	G		g__Erythrobacter
+0.35	1184000	0	G		g__UBA2463
+0.27	903000	0	G		g__Antarctobacter
+0.26	890000	0	G		g__JAAUTG01
+0.16	550999	0	G		g__Rubrimonas
+0.08	255000	0	G		g__Roseococcus
+0.07	240999	0	G		g__JAAKFF01
+0.07	239000	0	G		g__Algicoccus
+0.07	226000	0	G		g__CAIKAF01
+0.04	135000	0	G		g__Mangrovicoccus
+0.04	118999	0	G		g__JANSXY01
+0.03	115999	0	G		g__Gemmobacter_B
+0.03	111000	0	G		g__Albidovulum
+0.03	102000	0	G		g__JACXUX01
+0.03	91000	0	G		g__Thetidibacter
+0.03	90000	0	G		g__HLUCCA09
+0.03	88000	0	G		g__Rhodovulum
+0.03	88000	0	G		g__Paracoccus
+0.02	80000	0	G		g__Sphingobium
+0.02	78000	0	G		g__Albimonas
+0.02	72000	0	G		g__Pseudotabrizicola
+0.02	71000	0	G		g__Ruixingdingia
+0.02	70000	0	G		g__Paroceanicella
+0.02	68000	0	G		g__CAITNM01
+0.02	65000	0	G		g__Oceaniglobus
+0.02	64000	0	G		g__Cereibacter_A
+0.02	57000	0	G		g__JALQTV01
+0.02	54000	0	G		g__Umezakia
+0.02	54000	0	G		g__JAMLIO01
+0.02	53000	0	G		g__Rhodobaculum
+0.02	51000	0	G		g__Frigidibacter
+0.01	50000	0	G		g__Roseicyclus
+0.01	42000	0	G		g__DAIUCA01
+0.01	41000	0	G		g__JBBCJM01
+0.01	39000	0	G		g__Gemmobacter
+0.01	38000	0	G		g__UBA6144
+0.01	37000	0	G		g__JAGYKE01
+0.01	36000	0	G		g__Tabrizicola
+0.01	32000	0	G		g__Oceanicaulis
+0.01	31000	0	G		g__JBFKQC01
+0.01	30000	0	G		g__Amaricoccus
+0.01	29000	0	G		g__Bieblia_A
+0.01	24000	0	G		g__Maricicauda_A
+0.01	22000	0	G		g__Dinoroseobacter
+0.01	20000	0	G		g__JAHDXW01
+0.01	18000	0	G		g__Rhodosalinus
+0.01	18000	0	G		g__Acidimangrovimonas
+0.34	1154000	1154000	S		s__UBA2463 sp030828265
+0.29	991000	991000	S		s__Meridianimarinicoccus sp036770665
+0.27	903000	903000	S		s__Antarctobacter aquimaris
+0.25	851999	851999	S		s__JAAUTG01 sp012031785
+0.20	666000	666000	S		s__Meridianimarinicoccus zhengii
+0.09	291000	291000	S		s__Rubrimonas sp036770645
+0.07	240999	240999	S		s__JAAKFF01 sp029556005
+0.07	234000	234000	S		s__Erythrobacter sp001557115
+0.06	190000	190000	S		s__Algicoccus sp945876565
+0.05	173999	173999	S		s__Erythrobacter sp003724185
+0.05	160000	160000	S		s__CAIKAF01 sp030427255
+0.04	135000	135000	S		s__Mangrovicoccus sp005870025
+0.04	122000	122000	S		s__Erythrobacter sp027531395
+0.04	118999	118999	S		s__JANSXY01 sp024742695
+0.04	118000	118000	S		s__Roseococcus suduntuyensis
+0.03	112000	112000	S		s__Meridianimarinicoccus roseus
+0.03	110000	110000	S		s__Erythrobacter donghaensis
+0.03	107000	107000	S		s__Rubrimonas sp036735545
+0.03	105000	105000	S		s__Erythrobacter sp002855495
+0.03	102000	102000	S		s__JACXUX01 sp014763725
+0.03	100000	100000	S		s__Erythrobacter sp903934325
+0.03	95000	95000	S		s__Erythrobacter sp032116115
+0.03	91000	91000	S		s__Thetidibacter halocola
+0.03	90000	90000	S		s__HLUCCA09 sp003340565
+0.02	81000	81000	S		s__Albidovulum sp033436765
+0.02	80000	80000	S		s__Sphingobium sp035911355
+0.02	78000	78000	S		s__Albimonas sp029223255
+0.02	77000	77000	S		s__Rubrimonas sp036788415
+0.02	75000	75000	S		s__Erythrobacter donghaensis_B
+0.02	71000	71000	S		s__Ruixingdingia sedimenti
+0.02	70000	70000	S		s__Paroceanicella sp003448965
+0.02	68000	68000	S		s__CAITNM01 sp018062345
+0.02	68000	68000	S		s__Rhodovulum marinum
+0.02	66000	66000	S		s__CAIKAF01 sp018401695
+0.02	65000	65000	S		s__Oceaniglobus roseus
+0.02	64000	64000	S		s__Cereibacter_A sp002407205
+0.02	62999	62999	S		s__Erythrobacter sp013822695
+0.02	62000	62000	S		s__Paracoccus stylophorae
+0.02	60000	60000	S		s__Erythrobacter sp001556995
+0.02	58000	58000	S		s__Roseococcus sp035998215
+0.02	57000	57000	S		s__JALQTV01 sp030729925
+0.02	54000	54000	S		s__Umezakia bergii
+0.02	54000	54000	S		s__Erythrobacter sp026586795
+0.02	54000	54000	S		s__JAMLIO01 sp041740515
+0.02	53000	53000	S		s__Rhodobaculum claviforme
+0.02	51000	51000	S		s__Erythrobacter dokdonensis
+0.02	51000	51000	S		s__Gemmobacter_B sp041191745
+0.02	51000	51000	S		s__Frigidibacter oleivorans
+0.01	50000	50000	S		s__Roseicyclus mahoneyensis
+0.01	49000	49000	S		s__Algicoccus sp021208885
+0.01	44000	44000	S		s__Erythrobacter sp036788335
+0.01	42000	42000	S		s__DAIUCA01 sp036846405
+0.01	42000	42000	S		s__Erythrobacter sp019750455
+0.01	42000	42000	S		s__Erythrobacter colymbi
+0.01	42000	42000	S		s__Rubrimonas cliftonensis
+0.01	41000	41000	S		s__Pseudotabrizicola sp016936395
+0.01	41000	41000	S		s__JBBCJM01 sp037190175
+0.01	39000	39000	S		s__Gemmobacter caeni
+0.01	38000	38000	S		s__UBA6144 sp021299675
+0.01	38000	38000	S		s__JAAUTG01 sp036835365
+0.01	37000	37000	S		s__JAGYKE01 sp018401465
+0.01	36000	36000	S		s__Tabrizicola thermarum
+0.01	35000	35000	S		s__Roseococcus thiosulfatophilus
+0.01	35000	35000	S		s__Gemmobacter_B sp041397045
+0.01	34000	34000	S		s__Rubrimonas sp007693835
+0.01	32000	32000	S		s__Oceanicaulis sp040112665
+0.01	31000	31000	S		s__JBFKQC01 sp041627895
+0.01	31000	31000	S		s__Pseudotabrizicola nectariphila_A
+0.01	30000	30000	S		s__Erythrobacter ramosus
+0.01	30000	30000	S		s__Albidovulum sp025751575
+0.01	30000	30000	S		s__Amaricoccus sp937872465
+0.01	30000	30000	S		s__Gemmobacter_B sp014654775
+0.01	30000	30000	S		s__UBA2463 sp018402635
+0.01	29000	29000	S		s__Erythrobacter sp028621955
+0.01	29000	29000	S		s__Bieblia_A vinaykumarii
+0.01	26000	26000	S		s__Erythrobacter tepidarius
+0.01	26000	26000	S		s__Paracoccus sanguinis
+0.01	25000	25000	S		s__Roseococcus flocculans
+0.01	25000	25000	S		s__Erythrobacter sp002215495
+0.01	24000	24000	S		s__Maricicauda_A salina
+0.01	22000	22000	S		s__Dinoroseobacter sp030425945
+0.01	22000	22000	S		s__Erythrobacter sp001296025
+0.01	20000	20000	S		s__JAHDXW01 sp023383015
+0.01	20000	20000	S		s__Rhodovulum steppense
+0.01	20000	20000	S		s__Erythrobacter sp001720465
+0.01	19000	19000	S		s__Roseococcus microcysteis
+0.01	18000	18000	S		s__Rhodosalinus sp041685465
+0.01	18000	18000	S		s__Acidimangrovimonas sediminis
+0.00	16000	16000	S		s__Erythrobacter sp039033515
+0.00	15000	15000	S		s__Erythrobacter sp030731635
+0.00	14000	14000	S		s__Erythrobacter sp027487015
+0.00	13000	13000	S		s__Erythrobacter sp027489065

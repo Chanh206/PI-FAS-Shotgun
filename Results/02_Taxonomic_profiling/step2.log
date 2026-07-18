@@ -1,0 +1,99 @@
+[2026-07-18 13:13:25 +0700] Command: Scripts/02_taxonomic_profiling.sh /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/step2.log
+[2026-07-18 13:13:25 +0700] Host: admin01-123456789; threads=16
+[2026-07-18 13:13:25 +0700] START JC1A Kraken2: kraken2 --db /tmp/k2_standard_08_GB_20260626 --threads 16 --paired --gzip-compressed --confidence 0.10 --minimum-hit-groups 2 --report /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.report.tsv --report-zero-counts --output /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.classifications.tsv /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JC1A_R2.clean.fastq.gz
+Loading database information... done.
+101169 sequences (38.68 Mbp) processed in 0.992s (6116.7 Kseq/m, 2338.53 Mbp/m).
+  2887 sequences classified (2.85%)
+  98282 sequences unclassified (97.15%)
+[2026-07-18 13:13:32 +0700] END JC1A Kraken2
+[2026-07-18 13:13:32 +0700] START JC1A Bracken G: bracken -d /tmp/k2_standard_08_GB_20260626 -i /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.report.tsv -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.bracken.G.tsv -w /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.bracken.G.report.tsv -r 200 -l G -t 10
+ >> Checking for Valid Options...
+ >> Running Bracken 
+      >> python src/est_abundance.py -i /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.report.tsv -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.bracken.G.tsv -k /tmp/k2_standard_08_GB_20260626/database200mers.kmer_distrib -l G -t 10
+>> Checking report file: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.report.tsv
+PROGRAM START TIME: 07-18-2026 06:13:32
+BRACKEN SUMMARY (Kraken report: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.report.tsv)
+    >>> Threshold: 10 
+    >>> Number of genuses in sample: 5723 
+	  >> Number of genuses with reads > threshold: 9 
+	  >> Number of genuses with reads < threshold: 5714 
+    >>> Total reads in sample: 101169
+	  >> Total reads kept at genuses level (reads > threshold): 2392
+	  >> Total reads discarded (genuses reads < threshold): 45
+	  >> Reads distributed: 384
+	  >> Reads not distributed (eg. no genuses above threshold): 66
+	  >> Unclassified reads: 98282
+BRACKEN OUTPUT PRODUCED: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.bracken.G.tsv
+PROGRAM END TIME: 07-18-2026 06:13:32
+  Bracken complete.
+[2026-07-18 13:13:32 +0700] END JC1A Bracken G
+[2026-07-18 13:13:32 +0700] START JC1A Bracken S: bracken -d /tmp/k2_standard_08_GB_20260626 -i /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.report.tsv -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.bracken.S.tsv -w /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.bracken.S.report.tsv -r 200 -l S -t 10
+ >> Checking for Valid Options...
+ >> Running Bracken 
+      >> python src/est_abundance.py -i /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.report.tsv -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.bracken.S.tsv -k /tmp/k2_standard_08_GB_20260626/database200mers.kmer_distrib -l S -t 10
+>> Checking report file: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.report.tsv
+PROGRAM START TIME: 07-18-2026 06:13:32
+BRACKEN SUMMARY (Kraken report: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.kraken2.report.tsv)
+    >>> Threshold: 10 
+    >>> Number of species in sample: 31652 
+	  >> Number of species with reads > threshold: 3 
+	  >> Number of species with reads < threshold: 31649 
+    >>> Total reads in sample: 101169
+	  >> Total reads kept at species level (reads > threshold): 2149
+	  >> Total reads discarded (species reads < threshold): 32
+	  >> Reads distributed: 460
+	  >> Reads not distributed (eg. no species above threshold): 246
+	  >> Unclassified reads: 98282
+BRACKEN OUTPUT PRODUCED: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JC1A.bracken.S.tsv
+PROGRAM END TIME: 07-18-2026 06:13:33
+  Bracken complete.
+[2026-07-18 13:13:33 +0700] END JC1A Bracken S
+[2026-07-18 13:13:33 +0700] START JP4D Kraken2: kraken2 --db /tmp/k2_standard_08_GB_20260626 --threads 16 --paired --gzip-compressed --confidence 0.10 --minimum-hit-groups 2 --report /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.kraken2.report.tsv --report-zero-counts --output /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.kraken2.classifications.tsv /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R1.clean.fastq.gz /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/01_Quality_control/clean_reads/JP4D_R2.clean.fastq.gz
+Loading database information... done.
+926912 sequences (391.12 Mbp) processed in 7.564s (7352.2 Kseq/m, 3102.37 Mbp/m).
+  1484 sequences classified (0.16%)
+  925428 sequences unclassified (99.84%)
+[2026-07-18 13:13:47 +0700] END JP4D Kraken2
+[2026-07-18 13:13:47 +0700] START JP4D Bracken G: bracken -d /tmp/k2_standard_08_GB_20260626 -i /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.kraken2.report.tsv -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.bracken.G.tsv -w /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.bracken.G.report.tsv -r 200 -l G -t 10
+ >> Checking for Valid Options...
+ >> Running Bracken 
+      >> python src/est_abundance.py -i /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.kraken2.report.tsv -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.bracken.G.tsv -k /tmp/k2_standard_08_GB_20260626/database200mers.kmer_distrib -l G -t 10
+>> Checking report file: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.kraken2.report.tsv
+PROGRAM START TIME: 07-18-2026 06:13:47
+BRACKEN SUMMARY (Kraken report: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.kraken2.report.tsv)
+    >>> Threshold: 10 
+    >>> Number of genuses in sample: 5723 
+	  >> Number of genuses with reads > threshold: 1 
+	  >> Number of genuses with reads < threshold: 5722 
+    >>> Total reads in sample: 926912
+	  >> Total reads kept at genuses level (reads > threshold): 168
+	  >> Total reads discarded (genuses reads < threshold): 56
+	  >> Reads distributed: 277
+	  >> Reads not distributed (eg. no genuses above threshold): 983
+	  >> Unclassified reads: 925428
+BRACKEN OUTPUT PRODUCED: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.bracken.G.tsv
+PROGRAM END TIME: 07-18-2026 06:13:47
+  Bracken complete.
+[2026-07-18 13:13:48 +0700] END JP4D Bracken G
+[2026-07-18 13:13:48 +0700] START JP4D Bracken S: bracken -d /tmp/k2_standard_08_GB_20260626 -i /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.kraken2.report.tsv -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.bracken.S.tsv -w /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.bracken.S.report.tsv -r 200 -l S -t 10
+ >> Checking for Valid Options...
+ >> Running Bracken 
+      >> python src/est_abundance.py -i /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.kraken2.report.tsv -o /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.bracken.S.tsv -k /tmp/k2_standard_08_GB_20260626/database200mers.kmer_distrib -l S -t 10
+>> Checking report file: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.kraken2.report.tsv
+PROGRAM START TIME: 07-18-2026 06:13:48
+BRACKEN SUMMARY (Kraken report: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.kraken2.report.tsv)
+    >>> Threshold: 10 
+    >>> Number of species in sample: 31652 
+	  >> Number of species with reads > threshold: 1 
+	  >> Number of species with reads < threshold: 31651 
+    >>> Total reads in sample: 926912
+	  >> Total reads kept at species level (reads > threshold): 168
+	  >> Total reads discarded (species reads < threshold): 34
+	  >> Reads distributed: 277
+	  >> Reads not distributed (eg. no species above threshold): 1005
+	  >> Unclassified reads: 925428
+BRACKEN OUTPUT PRODUCED: /mnt/Users/thanhthanh_workspace/Project/PI_Feild_Application_Science/Results/02_Taxonomic_profiling/tables/JP4D.bracken.S.tsv
+PROGRAM END TIME: 07-18-2026 06:13:48
+  Bracken complete.
+[2026-07-18 13:13:48 +0700] END JP4D Bracken S
+[2026-07-18 13:13:48 +0700] Taxonomic-profiling step complete

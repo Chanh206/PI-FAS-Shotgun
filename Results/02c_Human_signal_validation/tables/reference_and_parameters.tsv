@@ -1,0 +1,7 @@
+parameter	value
+reference_build	GRCh38/hg38
+reference_index_file	GRCh38.mmi
+reference_location	local
+mapper_preset	sr
+high_confidence_MAPQ	30
+high_confidence_requirement	proper_pair_and_primary

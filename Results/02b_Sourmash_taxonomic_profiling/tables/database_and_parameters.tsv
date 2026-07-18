@@ -1,0 +1,10 @@
+parameter	value
+database_release	GTDB RS226
+database_file	gtdb-reps-rs226-k31.dna.zip
+taxonomy_file	gtdb-rs226.lineages.csv
+database_location	local (pre-existing database used for the recorded run)
+ksize	31
+scaled	1000
+abundance_tracking	true
+gather_engine	branchwater_fastgather
+gather_threshold_bp	10000
